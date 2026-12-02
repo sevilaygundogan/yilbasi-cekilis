@@ -1,3 +1,4 @@
+#  https://yilbasi-cekilisi-sigma.vercel.app/
 # 🎄 Yılbaşı Çekilişi (Gizli Noel Baba)
 
 Bir kişi oda kurup isimleri girer, tek bir linki gruba paylaşır. Herkes linkten kendi ismini seçer,
