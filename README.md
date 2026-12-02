@@ -1,5 +1,7 @@
 # 🎄 Yılbaşı Çekilişi (Gizli Noel Baba)
 
+**Canlı site:** https://yilbasi-cekilisi-sigma.vercel.app/
+
 Bir kişi oda kurup isimleri girer, tek bir linki gruba paylaşır. Herkes linkten kendi ismini seçer,
 bir PIN belirler ve kağıdını çeker. Herkes **yalnızca kendi** hediye alacağı kişiyi görür;
 organizatör dahil kimse başkasının eşleşmesini göremez.
