@@ -1,4 +1,3 @@
-#  https://yilbasi-cekilisi-sigma.vercel.app/
 # 🎄 Yılbaşı Çekilişi (Gizli Noel Baba)
 
 **Canlı site:** https://yilbasi-cekilisi-sigma.vercel.app/
